@@ -1,0 +1,31 @@
+name: Build CV
+
+on:
+  push:
+    branches: [master]
+    paths: ["cv/*.typ"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # The CV uses PT Serif, which isn't on the runner by default.
+      - run: sudo apt-get update && sudo apt-get install -y fonts-paratype
+
+      - uses: typst-community/setup-typst@v4
+
+      - run: typst compile cv/gasparrini_leonel_cv.typ cv/gasparrini_leonel_cv.pdf
+
+      # Commits made with GITHUB_TOKEN don't trigger workflows, so this can't loop.
+      - name: Commit PDF if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add cv/gasparrini_leonel_cv.pdf
+          git diff --cached --quiet || { git commit -m "Build CV PDF"; git push; }

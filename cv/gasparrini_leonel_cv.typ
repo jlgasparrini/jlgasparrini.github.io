@@ -55,7 +55,6 @@
     - *Working with the founders:* I work daily with both co-founders, turn requirements into scoped features and propose process changes that save time and money.
     - *AI in production:* co-built the framework that takes a ticket to a reviewed pull request; I wrote its rules and skills. Every change still passes reviewer agents, tests, human review and QA.
     - *Slack agent:* helped set up an agent that runs releases, answers support and QA questions, and turns bug reports into fully defined tickets.
-    // TODO: replace with one real example, e.g. "the X module, scoped at N weeks, shipped in N days".
     - *Delivery speed:* features that used to take weeks or months now ship in days.
   ],
 )
@@ -69,12 +68,9 @@
     #linebreak()
     Checkout and payments for a marketplace with over a million sellers. Partnered with the teams of three acquired companies on data sync, and with accounting to reconcile payment balances.
 
-    // TODO: add the outcome (one checkout instead of three? fewer incidents? faster launches?).
     - *Checkout unification:* consolidated the checkout systems of three acquired companies: unified promo codes, centralized shipping and a payment processing abstraction.
     - *Payment infrastructure:* built the Dwolla wire-transfer integration (React UI, Rails API, Sidekiq jobs) for a high-volume payment flow.
-    // TODO: add scale (codebase size, duration, teams involved).
     - *Rails upgrade:* led the migration from Rails 5 to Rails 7.2 with zero downtime.
-    // TODO: add the result, e.g. "cut p95 search latency from X to Y ms".
     - *Search performance:* fixed N+1 queries, Elasticsearch sync issues and missing caching.
   ],
 )
@@ -86,14 +82,12 @@
 #oneline-two(entry1: [*Backend Engineer, Rootstrap* (Uruguay): rental e-commerce, Recurly and Best Buy APIs], entry2: [2019 – 2020])
 #oneline-two(entry1: [*Software Engineer, Toptive* (Argentina): a new US client and domain every 2–3 months], entry2: [2018 – 2019])
 #oneline-two(entry1: [*Software Engineer, Linkgua* (Spain): recommendation widget for publisher sites], entry2: [2017 – 2018])
-// TODO: if this overlapped Plum, say so (e.g. "part-time") so it doesn't read as a mistake.
 #oneline-two(entry1: [*Technical Lead, Concejo Deliberante Río Cuarto*: intern to tech lead in 6 months], entry2: [2015 – 2017])
 #oneline-two(entry1: [*Software Engineer, Plum* (Argentina): Rails web apps for local and US clients], entry2: [2013 – 2017])
 
 #sectionsep
 // Education
 #section("Education")
-// TODO: the old CV said 2010 – 2014; keep one range everywhere, LinkedIn included.
 #education(
   institution: [Universidad Nacional de Río Cuarto],
   major: [Analyst in Computer Sciences (3-year degree); further B.S. in Computer Science coursework until 2015],
