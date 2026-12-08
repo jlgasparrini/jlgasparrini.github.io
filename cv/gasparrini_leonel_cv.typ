@@ -90,7 +90,7 @@
 #section("Education")
 #education(
   institution: [Universidad Nacional de Río Cuarto],
-  major: [Analyst in Computer Science (3-year degree, 2013); all B.S. in Computer Science coursework completed],
+  major: [Analyst in Computer Science (3-year intermediate degree, 2013); all B.S. coursework completed],
   date: "2010 – 2015",
   location: "Argentina",
   description: [Teaching assistant, Data Structures & Algorithms II. ACM ICPC Regional: 1st (2015), 3rd (2014), 2nd (2013), as contestant and coach.],
